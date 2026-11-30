@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-11-29
+# QA & Archaeology Vacancies — 2026-11-30
 
-## Cycle: 2026-11-29_cycle-000035
+## Cycle: 2026-11-30_cycle-000038
 
 ---
 
@@ -98,5 +98,5 @@
 
 
 ---
-*Generated: 2026-11-29 01:10:35 UTC*
+*Generated: 2026-11-30 01:29:05 UTC*
 *Pipeline: Combined QA + Archaeology*
