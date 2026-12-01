@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-11-30
+# QA & Archaeology Vacancies — 2026-12-01
 
-## Cycle: 2026-11-30_cycle-000038
+## Cycle: 2026-12-01_cycle-000031
 
 ---
 
@@ -95,8 +95,28 @@
 
 ---
 
+# Archaeology Vacancies in Leipzig Region — 2026-12-01
 
+**Vacancies: 1**
+
+## Listings
+
+### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
+**URL:** https://jobtensor.com/job/Wissenschaftliche-r-Mitarbeiter-in-mwd-Praktische-Denkmalpflege-ab2828426839
+**Employer:** Landesamt für Denkmalpflege und Archäologie Thüringen
+**Location:** Erfurt
+**Posted:** November 2026
+**Work mode:** On-site
+**Category:** Heritage Management
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Recent job board posting (≈1 month old) for heritage position at Thüringen Landesamt; Erfurt within 150km radius.
 
 ---
-*Generated: 2026-11-30 01:29:05 UTC*
+
+*Cycle: 2026-12-01_cycle-000031*
+*Search performed with 150km radius around Leipzig*
+*Terms: German + English archaeology academic positions*
+
+---
+*Generated: 2026-12-01 01:09:38 UTC*
 *Pipeline: Combined QA + Archaeology*
