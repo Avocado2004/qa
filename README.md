@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-02
+# QA & Archaeology Vacancies — 2026-12-03
 
-## Cycle: 2026-12-02_cycle-000031
+## Cycle: 2026-12-03_cycle-000051
 
 ---
 
@@ -95,8 +95,40 @@
 
 ---
 
+# Archaeology Vacancies in Leipzig Region — 2026-12-03
 
+**Vacancies: 2**
+
+## Listings
+
+### 1. Archäologe/Archäologin (m/w/d) - mit Grabungserfahrung
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090420-S
+**Employer:** NET-TEC Ingenieurgesellschaft mbH
+**Location:** Berlin
+**Posted:** Vor 3 Tagen veröffentlicht (relative)
+**Work mode:** Hybrid
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine field archaeology position in Berlin, which is within 150km of Leipzig (Berlin is in approved city list).
 
 ---
-*Generated: 2026-12-02 00:28:01 UTC*
+
+### 2. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
+**URL:** https://jobtensor.com/job/Wissenschaftliche-r-Mitarbeiter-in-mwd-Praktische-Denkmalpflege-ab2828426839
+**Employer:** Landesamt für Denkmalpflege und Archäologie Land Thüringen
+**Location:** Erfurt
+**Posted:** 2026-11-03
+**Work mode:** On-site
+**Category:** Heritage Management
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine heritage management position at German state heritage authority, location within 150km of Leipzig.
+
+---
+
+*Cycle: 2026-12-03_cycle-000051*
+*Search performed with 150km radius around Leipzig*
+*Terms: German + English archaeology academic positions*
+
+---
+*Generated: 2026-12-03 01:04:36 UTC*
 *Pipeline: Combined QA + Archaeology*
