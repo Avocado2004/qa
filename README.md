@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-04
+# QA & Archaeology Vacancies — 2026-12-05
 
-## Cycle: 2026-12-04_cycle-000045
+## Cycle: 2026-12-05_cycle-000023
 
 ---
 
@@ -95,64 +95,28 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-04
+# Archaeology Vacancies in Leipzig Region — 2026-12-05
 
-**Vacancies: 4**
+**Vacancies: 1**
 
 ## Listings
 
-### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
-**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
-**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
-**Location:** Erfurt
-**Posted:** Unknown
+### 1. Stellenausschreibung: Wissenschaftliche/r Fachreferent/in (w/m/d)
+**URL:** https://bldam-brandenburg.de/stellenausschreibung-wissenschaftliche-r-fachreferent-in-w-m-d
+**Employer:** Brandenburgisches Landesamt für Denkmalpflege und Archäologisches Landesmuseum (BLDAM)
+**Location:** Zossen, OT Wünsdorf
+**Posted:** 06.11.2025
 **Work mode:** Hybrid
 **Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage management position at a German state heritage authority, located in Erfurt which is within 150km of Leipzig.
+**Reason:** Genuine heritage management position at Brandenburg state heritage authority; Zossen near Potsdam (within 150km of Leipzig).
 
 ---
 
-### 2. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d) | Jobsuche der BA
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092336-S
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
-**Location:** Halle (Saale)
-**Posted:** Vor 3 Tagen (approx. 2026-12-01)
-**Work mode:** On-site
-**Category:** Internship/Trainee
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Current training position for excavation technician at a German Landesamt; location Halle (Saale) is within the 150km Leipzig radius city list.
-
----
-
-### 3. Wissenschaftliche Grabungsleitung (all genders) - Jobs bei BUCHHOLZ + PARTNER GmbH
-**URL:** https://buchholz-und-partner.jobs.personio.de/job/2186478?language=de
-**Employer:** BUCHHOLZ + PARTNER GmbH
-**Location:** Radefeld, Berlin, Gera, Heiligenberg am Bodensee
-**Posted:** Unknown
-**Work mode:** On-site
-**Category:** Excavation/Field
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeology employment position at German GmbH with locations (Radefeld, Gera) within 150km of Leipzig.
-
----
-
-### 4. Wissenschaftliche/r Referent/in (m/w/d) für Inventarisation und Denkmalvermittlung
-**URL:** https://www.karriereportal-stellen.berlin.de/Wissenschaftlicher-Referentin-mwd-fuer-Inventarisation-und-de-j70859.html
-**Employer:** Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen - Landesdenkmalamt Berlin
-**Location:** Berlin
-**Posted:** 03.12.2026
-**Work mode:** Hybrid
-**Category:** Heritage Management
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage management position at Berlin state heritage authority, located in Berlin within 150km of Leipzig.
-
----
-
-*Cycle: 2026-12-04_cycle-000045*
+*Cycle: 2026-12-05_cycle-000023*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-04 01:31:22 UTC*
+*Generated: 2026-12-05 00:58:12 UTC*
 *Pipeline: Combined QA + Archaeology*
