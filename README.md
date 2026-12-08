@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-07
+# QA & Archaeology Vacancies — 2026-12-08
 
-## Cycle: 2026-12-07_cycle-000031
+## Cycle: 2026-12-08_cycle-000025
 
 ---
 
@@ -95,28 +95,8 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-07
 
-**Vacancies: 1**
-
-## Listings
-
-### 1. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092336-S
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
-**Location:** Halle (Saale)
-**Posted:** 2026-12-01
-**Work mode:** On-site
-**Category:** Internship/Trainee
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Current training position for certified excavation technician at a state heritage authority, located in Halle (Saale) within 150km of Leipzig.
 
 ---
-
-*Cycle: 2026-12-07_cycle-000031*
-*Search performed with 150km radius around Leipzig*
-*Terms: German + English archaeology academic positions*
-
----
-*Generated: 2026-12-07 00:58:01 UTC*
+*Generated: 2026-12-08 01:18:08 UTC*
 *Pipeline: Combined QA + Archaeology*
