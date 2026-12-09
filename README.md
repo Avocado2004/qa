@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-08
+# QA & Archaeology Vacancies — 2026-12-09
 
-## Cycle: 2026-12-08_cycle-000025
+## Cycle: 2026-12-09_cycle-000023
 
 ---
 
@@ -95,8 +95,28 @@
 
 ---
 
+# Archaeology Vacancies in Leipzig Region — 2026-12-09
 
+**Vacancies: 1**
+
+## Listings
+
+### 1. Archäologe/Archäologin (m/w/d) - mit Grabungserfahrung | Jobsuche der BA
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090420-S
+**Employer:** NET-TEC Ingenieurgesellschaft mbH
+**Location:** Berlin
+**Posted:** 2026-11-30 (approx. 9 days before 2026-12-09)
+**Work mode:** On-site
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine archaeologist position with excavation experience at German engineering firm in Berlin, within 150km of Leipzig.
 
 ---
-*Generated: 2026-12-08 01:18:08 UTC*
+
+*Cycle: 2026-12-09_cycle-000023*
+*Search performed with 150km radius around Leipzig*
+*Terms: German + English archaeology academic positions*
+
+---
+*Generated: 2026-12-09 01:23:25 UTC*
 *Pipeline: Combined QA + Archaeology*
