@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-09
+# QA & Archaeology Vacancies — 2026-12-10
 
-## Cycle: 2026-12-09_cycle-000023
+## Cycle: 2026-12-10_cycle-000023
 
 ---
 
@@ -95,28 +95,39 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-09
+# Archaeology Vacancies in Leipzig Region — 2026-12-10
 
-**Vacancies: 1**
+**Vacancies: 2**
 
 ## Listings
 
-### 1. Archäologe/Archäologin (m/w/d) - mit Grabungserfahrung | Jobsuche der BA
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090420-S
-**Employer:** NET-TEC Ingenieurgesellschaft mbH
-**Location:** Berlin
-**Posted:** 2026-11-30 (approx. 9 days before 2026-12-09)
-**Work mode:** On-site
-**Category:** Excavation/Field
+### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
+**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
+**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
+**Location:** Erfurt
+**Posted:** Nicht angegeben
+**Work mode:** Hybrid
+**Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeologist position with excavation experience at German engineering firm in Berlin, within 150km of Leipzig.
+**Reason:** Genuine heritage management position at a German state heritage authority; Erfurt is within the 150km Leipzig radius.
 
 ---
 
-*Cycle: 2026-12-09_cycle-000023*
+### 2. Wissenschaftliche Grabungsleitung (all genders) - Jobs bei BUCHHOLZ + PARTNER GmbH
+**URL:** https://buchholz-und-partner.jobs.personio.de/job/2186478?language=de
+**Employer:** BUCHHOLZ + PARTNER GmbH
+**Location:** Radefeld, Berlin, Gera, Heiligenberg am Bodensee
+**Work mode:** On-site
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine job posting for scientific excavation leader at German GmbH with locations in Berlin and Gera (within 150km of Leipzig).
+
+---
+
+*Cycle: 2026-12-10_cycle-000023*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-09 01:23:25 UTC*
+*Generated: 2026-12-10 01:26:05 UTC*
 *Pipeline: Combined QA + Archaeology*
