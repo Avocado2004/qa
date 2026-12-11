@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-10
+# QA & Archaeology Vacancies — 2026-12-11
 
-## Cycle: 2026-12-10_cycle-000023
+## Cycle: 2026-12-11_cycle-000025
 
 ---
 
@@ -95,39 +95,28 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-10
+# Archaeology Vacancies in Leipzig Region — 2026-12-11
 
-**Vacancies: 2**
+**Vacancies: 1**
 
 ## Listings
 
-### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
-**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
-**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
-**Location:** Erfurt
-**Posted:** Nicht angegeben
-**Work mode:** Hybrid
-**Category:** Heritage Management
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage management position at a German state heritage authority; Erfurt is within the 150km Leipzig radius.
-
----
-
-### 2. Wissenschaftliche Grabungsleitung (all genders) - Jobs bei BUCHHOLZ + PARTNER GmbH
-**URL:** https://buchholz-und-partner.jobs.personio.de/job/2186478?language=de
-**Employer:** BUCHHOLZ + PARTNER GmbH
-**Location:** Radefeld, Berlin, Gera, Heiligenberg am Bodensee
+### 1. Wissenschaftliche Grabungsleitung (all genders)
+**URL:** https://www.xing.com/jobs/schkeuditz-wissenschaftliche-grabungsleitung-all-genders-156575815
+**Employer:** BUCHHOLZ + PARTNER GmbH Energie, Wasser, Umwelt
+**Location:** Schkeuditz
+**Posted:** 2026-12-11
 **Work mode:** On-site
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine job posting for scientific excavation leader at German GmbH with locations in Berlin and Gera (within 150km of Leipzig).
+**Reason:** Genuine archaeology excavation leadership position in Schkeuditz, within 150km of Leipzig.
 
 ---
 
-*Cycle: 2026-12-10_cycle-000023*
+*Cycle: 2026-12-11_cycle-000025*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-10 01:26:05 UTC*
+*Generated: 2026-12-11 01:36:57 UTC*
 *Pipeline: Combined QA + Archaeology*
