@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-11
+# QA & Archaeology Vacancies — 2026-12-12
 
-## Cycle: 2026-12-11_cycle-000025
+## Cycle: 2026-12-12_cycle-000022
 
 ---
 
@@ -95,28 +95,28 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-11
+# Archaeology Vacancies in Leipzig Region — 2026-12-12
 
 **Vacancies: 1**
 
 ## Listings
 
-### 1. Wissenschaftliche Grabungsleitung (all genders)
-**URL:** https://www.xing.com/jobs/schkeuditz-wissenschaftliche-grabungsleitung-all-genders-156575815
-**Employer:** BUCHHOLZ + PARTNER GmbH Energie, Wasser, Umwelt
-**Location:** Schkeuditz
-**Posted:** 2026-12-11
-**Work mode:** On-site
-**Category:** Excavation/Field
+### 1. Wissenschaftliche/r Fachreferent/in (w/m/d) – BLDAM
+**URL:** https://bldam-brandenburg.de/stellenausschreibung-wissenschaftliche-r-fachreferent-in-w-m-d
+**Employer:** Brandenburgisches Landesamt für Denkmalpflege und Archäologisches Landesmuseum (BLDAM)
+**Location:** Zossen, OT Wünsdorf
+**Posted:** 06.11.2025
+**Work mode:** Hybrid
+**Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeology excavation leadership position in Schkeuditz, within 150km of Leipzig.
+**Reason:** Genuine heritage management position at Brandenburg state heritage authority, location within 150km of Leipzig (Berlin region).
 
 ---
 
-*Cycle: 2026-12-11_cycle-000025*
+*Cycle: 2026-12-12_cycle-000022*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-11 01:36:57 UTC*
+*Generated: 2026-12-12 01:05:24 UTC*
 *Pipeline: Combined QA + Archaeology*
