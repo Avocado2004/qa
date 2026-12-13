@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-12
+# QA & Archaeology Vacancies — 2026-12-13
 
-## Cycle: 2026-12-12_cycle-000022
+## Cycle: 2026-12-13_cycle-000022
 
 ---
 
@@ -95,28 +95,28 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-12
+# Archaeology Vacancies in Leipzig Region — 2026-12-13
 
 **Vacancies: 1**
 
 ## Listings
 
-### 1. Wissenschaftliche/r Fachreferent/in (w/m/d) – BLDAM
-**URL:** https://bldam-brandenburg.de/stellenausschreibung-wissenschaftliche-r-fachreferent-in-w-m-d
+### 1. Archäolog:in (m/w/d) als Leitung der Außenstelle Cottbus
+**URL:** https://bldam-brandenburg.de/stellen/stellenausschreibung-archaeologin-m-w-d-als-leitung-der-aussenstelle-cottbus
 **Employer:** Brandenburgisches Landesamt für Denkmalpflege und Archäologisches Landesmuseum (BLDAM)
-**Location:** Zossen, OT Wünsdorf
-**Posted:** 06.11.2025
+**Location:** Cottbus
+**Posted:** 30.01.2026
 **Work mode:** Hybrid
 **Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage management position at Brandenburg state heritage authority, location within 150km of Leipzig (Berlin region).
+**Reason:** Genuine archaeology/heritage employment position at a German Landesamt, located in Cottbus (within 150km of Leipzig), posted 30.01.2026, hybrid work mode.
 
 ---
 
-*Cycle: 2026-12-12_cycle-000022*
+*Cycle: 2026-12-13_cycle-000022*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-12 01:05:24 UTC*
+*Generated: 2026-12-13 01:11:05 UTC*
 *Pipeline: Combined QA + Archaeology*
