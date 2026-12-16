@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-15
+# QA & Archaeology Vacancies — 2026-12-16
 
-## Cycle: 2026-12-15_cycle-000022
+## Cycle: 2026-12-16_cycle-000023
 
 ---
 
@@ -95,28 +95,28 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-15
+# Archaeology Vacancies in Leipzig Region — 2026-12-16
 
 **Vacancies: 1**
 
 ## Listings
 
-### 1. Stellenausschreibung Archäolog:in (m/w/d) als Leitung der Außenstelle Cottbus
-**URL:** https://bldam-brandenburg.de/stellen/stellenausschreibung-archaeologin-m-w-d-als-leitung-der-aussenstelle-cottbus
-**Employer:** Brandenburgisches Landesamt für Denkmalpflege und Archäologisches Landesmuseum (BLDAM)
-**Location:** Cottbus
-**Posted:** 30.01.2026
-**Work mode:** Hybrid
-**Category:** Heritage Management
+### 1. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
+**URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
+**Location:** Halle (Saale)
+**Posted:** 2. Dezember 2026
+**Work mode:** On-site
+**Category:** Internship/Trainee
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage management vacancy at a German state authority; Cottbus is within 150km of Leipzig.
+**Reason:** Genuine traineeship vacancy at German heritage authority, deadline 15.01.2027, location Halle (Saale) within 150km of Leipzig.
 
 ---
 
-*Cycle: 2026-12-15_cycle-000022*
+*Cycle: 2026-12-16_cycle-000023*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-15 01:38:50 UTC*
+*Generated: 2026-12-16 01:17:20 UTC*
 *Pipeline: Combined QA + Archaeology*
