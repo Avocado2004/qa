@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-16
+# QA & Archaeology Vacancies — 2026-12-17
 
-## Cycle: 2026-12-16_cycle-000023
+## Cycle: 2026-12-17_cycle-000023
 
 ---
 
@@ -95,28 +95,28 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-16
+# Archaeology Vacancies in Leipzig Region — 2026-12-17
 
 **Vacancies: 1**
 
 ## Listings
 
-### 1. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
-**URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
-**Location:** Halle (Saale)
-**Posted:** 2. Dezember 2026
-**Work mode:** On-site
-**Category:** Internship/Trainee
+### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
+**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
+**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
+**Location:** Erfurt
+**Posted:** Unknown
+**Work mode:** Hybrid
+**Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine traineeship vacancy at German heritage authority, deadline 15.01.2027, location Halle (Saale) within 150km of Leipzig.
+**Reason:** Current hybrid position at Thuringian state heritage authority in Erfurt.
 
 ---
 
-*Cycle: 2026-12-16_cycle-000023*
+*Cycle: 2026-12-17_cycle-000023*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-16 01:17:20 UTC*
+*Generated: 2026-12-17 01:09:53 UTC*
 *Pipeline: Combined QA + Archaeology*
