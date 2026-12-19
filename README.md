@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-18
+# QA & Archaeology Vacancies — 2026-12-19
 
-## Cycle: 2026-12-18_cycle-000012
+## Cycle: 2026-12-19_cycle-000009
 
 ---
 
@@ -95,28 +95,40 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-18
+# Archaeology Vacancies in Leipzig Region — 2026-12-19
 
-**Vacancies: 1**
+**Vacancies: 2**
 
 ## Listings
 
-### 1. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
-**URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
-**Location:** Halle (Saale)
-**Posted:** Veröffentlicht am 2. Dezember 2026
-**Work mode:** On-site
-**Category:** Excavation/Field
+### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege Thüringer Landesamt für Denkmalpflege und Archäologie in Erfurt bei Thueringen | Jetzt bewerben!
+**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
+**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
+**Location:** Erfurt
+**Posted:** 2026-12-19
+**Work mode:** Hybrid
+**Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeology employment vacancy at German heritage authority in Halle (Saale), within 150km of Leipzig; posted 2026-12-02; on-site field work.
+**Reason:** Genuine heritage position at Thuringian State Office for Heritage and Archaeology, located in Erfurt (within 150km of Leipzig), hybrid work mode.
 
 ---
 
-*Cycle: 2026-12-18_cycle-000012*
+### 2. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092336-S
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
+**Location:** Halle (Saale)
+**Posted:** 2026-12-01 (approx)
+**Work mode:** On-site
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine current vacancy for trainee excavation technician at Saxony-Anhalt State Heritage Authority, location Halle (Saale) within 150km of Leipzig.
+
+---
+
+*Cycle: 2026-12-19_cycle-000009*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-18 01:08:06 UTC*
+*Generated: 2026-12-19 00:39:52 UTC*
 *Pipeline: Combined QA + Archaeology*
