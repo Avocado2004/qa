@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-19
+# QA & Archaeology Vacancies — 2026-12-20
 
-## Cycle: 2026-12-19_cycle-000009
+## Cycle: 2026-12-20_cycle-000009
 
 ---
 
@@ -95,21 +95,21 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-19
+# Archaeology Vacancies in Leipzig Region — 2026-12-20
 
 **Vacancies: 2**
 
 ## Listings
 
-### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege Thüringer Landesamt für Denkmalpflege und Archäologie in Erfurt bei Thueringen | Jetzt bewerben!
-**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
-**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
-**Location:** Erfurt
-**Posted:** 2026-12-19
-**Work mode:** Hybrid
-**Category:** Heritage Management
+### 1. Grabungstechniker/in (m/w/d)
+**URL:** https://portal.oproma.de/jobs/grabungstechniker-in-m-w-d-ID-12782734
+**Employer:** ABBU GbR
+**Location:** Cottbus
+**Posted:** 08.12.2026
+**Work mode:** On-site
+**Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage position at Thuringian State Office for Heritage and Archaeology, located in Erfurt (within 150km of Leipzig), hybrid work mode.
+**Reason:** Genuine full-time archaeology field technician employment at ABBU GbR in Cottbus; Cottbus is within the Leipzig 150km radius list
 
 ---
 
@@ -117,18 +117,18 @@
 **URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092336-S
 **Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
 **Location:** Halle (Saale)
-**Posted:** 2026-12-01 (approx)
+**Posted:** Vor 19 Tagen
 **Work mode:** On-site
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine current vacancy for trainee excavation technician at Saxony-Anhalt State Heritage Authority, location Halle (Saale) within 150km of Leipzig.
+**Reason:** Genuine full-time employment/training position as certified excavation technician at Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt in Halle (Saale); Halle is within the Leipzig 150km radius list
 
 ---
 
-*Cycle: 2026-12-19_cycle-000009*
+*Cycle: 2026-12-20_cycle-000009*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-19 00:39:52 UTC*
+*Generated: 2026-12-20 00:54:40 UTC*
 *Pipeline: Combined QA + Archaeology*
