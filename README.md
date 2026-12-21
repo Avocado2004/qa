@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-20
+# QA & Archaeology Vacancies — 2026-12-21
 
-## Cycle: 2026-12-20_cycle-000009
+## Cycle: 2026-12-21_cycle-000009
 
 ---
 
@@ -95,40 +95,63 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-20
+# Archaeology Vacancies in Leipzig Region — 2026-12-21
 
-**Vacancies: 2**
+**Vacancies: 4**
 
 ## Listings
 
-### 1. Grabungstechniker/in (m/w/d)
-**URL:** https://portal.oproma.de/jobs/grabungstechniker-in-m-w-d-ID-12782734
-**Employer:** ABBU GbR
-**Location:** Cottbus
-**Posted:** 08.12.2026
-**Work mode:** On-site
-**Category:** Excavation/Field
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine full-time archaeology field technician employment at ABBU GbR in Cottbus; Cottbus is within the Leipzig 150km radius list
-
----
-
-### 2. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
+### 1. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
 **URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004092336-S
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
 **Location:** Halle (Saale)
-**Posted:** Vor 19 Tagen
+**Posted:** Vor 20 Tagen veröffentlicht
 **Work mode:** On-site
-**Category:** Excavation/Field
+**Category:** Internship/Trainee
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine full-time employment/training position as certified excavation technician at Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt in Halle (Saale); Halle is within the Leipzig 150km radius list
+**Reason:** Same genuine training position at Landesamt Sachsen-Anhalt via Bundesagentur für Arbeit; Arbeitsort Halle (Saale) within Leipzig radius; application deadline 15.01.2027.
 
 ---
 
-*Cycle: 2026-12-20_cycle-000009*
+### 2. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
+**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
+**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
+**Location:** Erfurt
+**Work mode:** Hybrid
+**Category:** Heritage Management
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Current genuine heritage position at Thüringer Landesamt für Denkmalpflege und Archäologie in Erfurt; Erfurt is in the 150 km Leipzig list and TLDA is a German public authority.
+
+---
+
+### 3. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
+**URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte –
+**Location:** Halle (Saale)
+**Posted:** 2. Dezember 2026
+**Work mode:** On-site
+**Category:** Internship/Trainee
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine fixed-term full-time training employment (TV-L) at Landesamt Sachsen-Anhalt; Arbeitsort Halle (Saale) is within the 150km Leipzig radius; posted 2.12.2026, deadline 15.01.2027.
+
+---
+
+### 4. Wissenschaftliche/r Volontär/in (m/w/d) mit Schwerpunkt Gartendenkmalpflege
+**URL:** https://www.xing.com/jobs/berlin-wissenschaftliche-volontaer-schwerpunkt-gartendenkmalpflege-159722609
+**Employer:** Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen (Landesdenkmalamt Berlin)
+**Location:** Berlin
+**Posted:** 14.12.2026
+**Work mode:** On-site
+**Category:** Internship/Trainee
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine voluntary traineeship in garden monument conservation at Berlin's Landesdenkmalamt; Berlin is within 150km radius of Leipzig; on-site work mode stated.
+
+---
+
+*Cycle: 2026-12-21_cycle-000009*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-20 00:54:40 UTC*
+*Generated: 2026-12-21 00:43:54 UTC*
 *Pipeline: Combined QA + Archaeology*
