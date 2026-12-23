@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-22
+# QA & Archaeology Vacancies — 2026-12-23
 
-## Cycle: 2026-12-22_cycle-000009
+## Cycle: 2026-12-23_cycle-000009
 
 ---
 
@@ -95,40 +95,76 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-22
+# Archaeology Vacancies in Leipzig Region — 2026-12-23
 
-**Vacancies: 2**
+**Vacancies: 5**
 
 ## Listings
 
-### 1. Wissenschaftliche/r Volontär/in (m/w/d) mit Schwerpunkt Gartendenkmalpflege
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/14795-70114_126569-S
-**Employer:** Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen
-**Location:** Berlin
-**Posted:** 2026-12-14
-**Work mode:** Hybrid
-**Category:** Internship/Trainee
+### 1. Grabungsleiter/in bzw. Archäologe/in (m/w/d)
+**URL:** https://talents.studysmarter.de/companies/rene-methner-und-lars-ruhnow/grabungsleiter-in-bzw-archaeologe-in-m-w-d-grabungsleiter-in-5736270
+**Employer:** Rene Methner und Lars Ruhnow
+**Location:** Cottbus
+**Posted:** Unknown
+**Work mode:** On-site
+**Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage trainee position at Berlin state heritage authority, location Berlin within 150km of Leipzig.
+**Reason:** Genuine excavation position in Cottbus (within 150km of Leipzig), posted on StudySmarter aggregator but employer is German archaeology firm.
 
 ---
 
-### 2. Wissenschaftliche/r Referent/in (m/w/d) für Inventarisation und Denkmalvermittlung
-**URL:** https://www.karriereportal-stellen.berlin.de/Wissenschaftlicher-Referentin-mwd-fuer-Inventarisation-und-de-j70859.html
-**Employer:** Senatsverwaltung für Stadtentwicklung, Bauen und Wohnen
-**Location:** Berlin
-**Posted:** 03.12.2026
+### 2. Grabungstechniker (m/w/d)
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195556-S
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
+**Location:** Halle (Saale)
+**Posted:** 22.12.2026
+**Work mode:** On-site
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Current excavation technician position at state heritage authority in Halle (Saale), within 150km of Leipzig.
+
+---
+
+### 3. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege Thüringer Landesamt für Denkmalpflege und Archäologie in Erfurt bei Thueringen | Jetzt bewerben!
+**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
+**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
+**Location:** Erfurt
+**Posted:** Unknown
 **Work mode:** Hybrid
 **Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine heritage management position at Berlin state authority.
+**Reason:** Current hybrid position at TLDA Erfurt for practical heritage conservation.
 
 ---
 
-*Cycle: 2026-12-22_cycle-000009*
+### 4. Archäologen / Leiter archäologischer Grabungen (m/w/d) | Jobsuche der BA
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195504-S
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
+**Location:** Halle (Saale)
+**Posted:** Gestern veröffentlicht (2026-12-22)
+**Work mode:** On-site
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Current excavation leadership position at Landesamt Sachsen-Anhalt in Halle (within 150km radius).
+
+---
+
+### 5. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
+**URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
+**Location:** Halle (Saale)
+**Posted:** 02.12.2026
+**Work mode:** On-site
+**Category:** Internship/Trainee
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Current training position for certified excavation technician at state heritage authority in Halle (Saale), within 150km of Leipzig.
+
+---
+
+*Cycle: 2026-12-23_cycle-000009*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-22 01:08:33 UTC*
+*Generated: 2026-12-23 00:47:48 UTC*
 *Pipeline: Combined QA + Archaeology*
