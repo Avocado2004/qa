@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-23
+# QA & Archaeology Vacancies — 2026-12-24
 
-## Cycle: 2026-12-23_cycle-000009
+## Cycle: 2026-12-24_cycle-000009
 
 ---
 
@@ -95,76 +95,76 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-23
+# Archaeology Vacancies in Leipzig Region — 2026-12-24
 
 **Vacancies: 5**
 
 ## Listings
 
-### 1. Grabungsleiter/in bzw. Archäologe/in (m/w/d)
-**URL:** https://talents.studysmarter.de/companies/rene-methner-und-lars-ruhnow/grabungsleiter-in-bzw-archaeologe-in-m-w-d-grabungsleiter-in-5736270
-**Employer:** Rene Methner und Lars Ruhnow
-**Location:** Cottbus
-**Posted:** Unknown
+### 1. Grabungstechniker/in (m/w/d) bei ABBU GbR
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1205378548-S
+**Employer:** ABBU GbR
+**Location:** Cottbus (Sitz), Arbeitsorte Prenzlau/Neubrandenburg
+**Posted:** vor 30+ Tagen veröffentlicht (geändert vor 12 Tagen)
 **Work mode:** On-site
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine excavation position in Cottbus (within 150km of Leipzig), posted on StudySmarter aggregator but employer is German archaeology firm.
+**Reason:** Genuine Grabungstechniker employment at German GbR seated in Cottbus (within 150km Leipzig list), field archaeology; listed via Bundesagentur für Arbeit.
 
 ---
 
-### 2. Grabungstechniker (m/w/d)
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195556-S
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
-**Location:** Halle (Saale)
-**Posted:** 22.12.2026
+### 2. Archäologen / Leiter archäologischer Grabungen (m/w/d)
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195504-S
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
+**Location:** Halle (Saale) (06114 Halle (Saale))
+**Posted:** Vor 2 Tagen veröffentlicht
 **Work mode:** On-site
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Current excavation technician position at state heritage authority in Halle (Saale), within 150km of Leipzig.
+**Reason:** Current archaeology excavation position at LDA Sachsen-Anhalt in Halle (Saale), which is within the Leipzig 150km radius city list.
 
 ---
 
-### 3. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege Thüringer Landesamt für Denkmalpflege und Archäologie in Erfurt bei Thueringen | Jetzt bewerben!
+### 3. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
 **URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
 **Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie
 **Location:** Erfurt
-**Posted:** Unknown
+**Posted:** Not specified
 **Work mode:** Hybrid
 **Category:** Heritage Management
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Current hybrid position at TLDA Erfurt for practical heritage conservation.
+**Reason:** Current heritage position at Thüringer Landesamt in Erfurt; Erfurt is within the Leipzig 150km radius city list.
 
 ---
 
-### 4. Archäologen / Leiter archäologischer Grabungen (m/w/d) | Jobsuche der BA
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195504-S
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
-**Location:** Halle (Saale)
-**Posted:** Gestern veröffentlicht (2026-12-22)
+### 4. Grabungstechniker (m/w/d) bei L.amt Denkmalpfl./Archäologie
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004195556-S
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte –
+**Location:** Halle (Saale) (Richard-Wagner-Str. 9, 06114)
+**Posted:** Vor 2 Tagen veröffentlicht
 **Work mode:** On-site
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Current excavation leadership position at Landesamt Sachsen-Anhalt in Halle (within 150km radius).
+**Reason:** Genuine Grabungstechniker position at Landesamt Sachsen-Anhalt in Halle (Saale) within Leipzig 150km radius; posted via Bundesagentur für Arbeit ~2 days before run date.
 
 ---
 
 ### 5. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
 **URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
-**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte –
 **Location:** Halle (Saale)
-**Posted:** 02.12.2026
+**Posted:** 2. Dezember 2026
 **Work mode:** On-site
-**Category:** Internship/Trainee
+**Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Current training position for certified excavation technician at state heritage authority in Halle (Saale), within 150km of Leipzig.
+**Reason:** Genuine Grabungstechniker training/employment position at Landesamt Sachsen-Anhalt in Halle (Saale), within 150km Leipzig; posted 02.12.2026, deadline 15.01.2027.
 
 ---
 
-*Cycle: 2026-12-23_cycle-000009*
+*Cycle: 2026-12-24_cycle-000009*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-23 00:47:48 UTC*
+*Generated: 2026-12-24 01:13:55 UTC*
 *Pipeline: Combined QA + Archaeology*
