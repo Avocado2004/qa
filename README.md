@@ -1,3 +1,9 @@
+# QA & Archaeology Vacancies — 2026-12-26
+
+## Cycle: 2026-12-26_cycle-224356
+
+---
+
 # QA Engineer Vacancies in Germany — 2026-12-26
 
 **Vacancies listed: 44**
@@ -110,3 +116,55 @@
 | Kimeta | Not used | 2026-12-26_cycle-13 | — | all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
 ║                                  |
+
+
+---
+
+# Archaeology Vacancies in Leipzig Region — 2026-12-26
+
+**Vacancies: 3**
+
+## Listings
+
+### 1. Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) Praktische Denkmalpflege
+**URL:** https://talents.studysmarter.de/companies/thueringen/erfurt/wissenschaftliche-r-mitarbeiter-in-m-w-d-praktische-denkmalpflege-thueringer-landesamt-fuer-denkmalpflege-und-archaeologie-46555930
+**Employer:** Thüringer Landesamt für Denkmalpflege und Archäologie (TLDA)
+**Location:** Erfurt
+**Work mode:** Hybrid
+**Category:** Heritage Management
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine heritage employment position at Thüringer Landesamt für Denkmalpflege und Archäologie in Erfurt; Erfurt is within the 150km Leipzig radius; Homeoffice is possible but not explicitly stated as Germany-wide remote.
+
+---
+
+### 2. Fortbildungsstelle zum geprüften Grabungstechniker (m/w/d)
+**URL:** https://www.museumsbund.de/stellenangebote/fortbildungsstelle-zum-geprueften-grabungstechniker-m-w-d-2
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
+**Location:** Halle (Saale)
+**Posted:** 02.12.2026
+**Work mode:** On-site
+**Category:** Internship/Trainee
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine Fortbildungsstelle (trainee employment) for geprüfter Grabungstechniker at Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt in Halle (Saale), within 150km of Leipzig; posted 02.12.2026, deadline 15.01.2027, so current.
+
+---
+
+### 3. Archäologen / Leiter archäologischer Grabungen (m/w/d)
+**URL:** https://www.getbaito.com/de/job/archaeologen-leiter-archaeologischer-grabungen-mwd-landesamt-fuer-denkmalpflege-und-archaeologie-sachsen-anhalt
+**Employer:** Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt – Landesmuseum für Vorgeschichte
+**Location:** Halle (Saale)
+**Posted:** Bewerbungsfrist 12.01.2027
+**Work mode:** Unknown
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine current Grabungsleiter position at Landesamt Sachsen-Anhalt; deadline 12.01.2027 is after run date 2026-12-26; Halle (Saale) is within the 150 km Leipzig radius.
+
+---
+
+*Cycle: 2026-12-26_cycle-224356*
+*Search performed with 150km radius around Leipzig*
+*Terms: German + English archaeology academic positions*
+
+---
+*Generated: 2026-12-26 23:53:42 UTC*
+*Pipeline: Combined QA + Archaeology*
