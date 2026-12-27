@@ -1,9 +1,3 @@
-# QA & Archaeology Vacancies — 2026-12-27
-
-## Cycle: 2026-12-27_cycle-011342
-
----
-
 # QA Engineer Vacancies in Germany — 2026-12-27
 
 **Vacancies listed: 42**
@@ -20,7 +14,7 @@
 | 1 | [Test Manager / Test Coordinator (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004105813-S) | 50Hertz Transmission GmbH AD Berlin | Berlin | 2026-12-03 | Hybrid | Current |
 | 2 | [Softwareentwickler:in – Test Automation & Tooling (all genders) - 2 Jahre befristet](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004197485-S) | gematik GmbH | Berlin | 2026-12-22 | Hybrid | Current |
 | 3 | [Software Tester (all genders) (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-c75960fa_JB5329703-S) | ]init[ AG | Berlin, Berlin, DE | 2026-12-24 | Unknown | Current |
-| 4 | [Software Tester - Schwerpunkt Barrierefreiheit (all  (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-8db1c66d_JB5317598-S) | ]init[ AG | Berlin, Berlin, DE | 2026-12-08 | Unknown | Current |
+| 4 | [Software Tester - Schwerpunkt Barrierefreiheit (all (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-8db1c66d_JB5317598-S) | ]init[ AG | Berlin, Berlin, DE | 2026-12-08 | Unknown | Current |
 | 5 | [Test Engineer (f/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-316201-S) | think-cell | Berlin | 2026-12-17 | Unknown | Current |
 | 6 | [Senior Test Automation Engineer - BundesMessenger (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f539j0455237-S) | BWI GmbH | Berlin | 2026-12-17 | Unknown | Current |
 | 7 | [QA Developer – Testautomatisierung & Agentic Testing (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19533-991567498-S) | Ströer SE & Co. KGaA | Berlin | 2026-12-22 | Hybrid | Current |
@@ -88,38 +82,27 @@
 ## Sources
 | Source | Status | Last checked | Last successful use | Reason |
 |---|---|---|---|---|
-| Indeed Deutschland | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked) |
-| LinkedIn Jobs | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: Camofox preflight: no card carries vacancy body text (a title alone is not a posting) -- card-1: 'Sign in to see who you already know at CHECK24' (1966 chars); card-2: 'Sign in to see who you already know at Wilken Software Group' (2032 chars |
-| Arbeitsagentur Jobsuche | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| StepStone | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| XING Jobs | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Hitmarker | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Remotive | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Arbeitnow Job Board API | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| GermanTechJobs | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
+| Indeed Deutschland | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked) |
+| LinkedIn Jobs | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: Camofox preflight: no card carries vacancy body text (a title alone is not a posting) -- card-1: 'Sign in to see who you already know at CHECK24' (2011 chars); card-2: 'Sign in to see who you already know at Wilken Software Group' (1985 chars). Listing offered  |
+| Arbeitsagentur Jobsuche | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| StepStone | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| XING Jobs | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: preflight: no card carries vacancy body text (a title alone is not a posting) -- 2 opened but all are indexes/teasers (card-1: '(Senior) SAP QM (PP oder MM) Consultant (m/w/d) - deutschlandweit' (5416 chars); card-2: 'Senior QA Engineer (m/f/d)' (3905 chars)).  |
+| Hitmarker | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| Remotive | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| Arbeitnow Job Board API | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| GermanTechJobs | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| EuroTechJobs Test Analyst / Germany | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| Adzuna Deutschland | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| Glassdoor Deutschland | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked) |
+| Monster Deutschland | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked) |
+| Berlin Startup Jobs | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| Germany Startup Jobs | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
-║               |
-| EuroTechJobs Test Analyst / Germany | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Adzuna Deutschland | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Glassdoor Deutschland | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked) |
-| Monster Deutschland | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked) |
-| Berlin Startup Jobs | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Germany Startup Jobs | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
+║                                  |
+| JobNinja | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
-║               |
-| JobNinja | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
+║                                  |
+| Jobs.de | Used | 2026-12-27_cycle-22 | 2026-12-27_cycle-22 | cards collected |
+| Kimeta | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
-║               |
-| Jobs.de | Used | 2026-12-27_cycle-21 | 2026-12-27_cycle-21 | cards collected |
-| Kimeta | Not used | 2026-12-27_cycle-21 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
-║     playwright install                                     ║
-║               |
-
-
----
-
-
-
----
-*Generated: 2026-12-27 01:59:36 UTC*
-*Pipeline: Combined QA + Archaeology*
+║                                  |
