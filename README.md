@@ -1,3 +1,9 @@
+# QA & Archaeology Vacancies — 2026-12-27
+
+## Cycle: 2026-12-27_cycle-183704
+
+---
+
 # QA Engineer Vacancies in Germany — 2026-12-27
 
 **Vacancies listed: 42**
@@ -106,3 +112,12 @@
 | Kimeta | Not used | 2026-12-27_cycle-22 | — | all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
 ║                                  |
+
+
+---
+
+
+
+---
+*Generated: 2026-12-27 19:21:29 UTC*
+*Pipeline: Combined QA + Archaeology*
