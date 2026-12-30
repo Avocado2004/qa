@@ -1,3 +1,9 @@
+# QA & Archaeology Vacancies — 2026-12-30
+
+## Cycle: 2026-12-30_cycle-000009
+
+---
+
 # QA Engineer Vacancies in Germany — 2026-12-30
 
 **Vacancies listed: 46**
@@ -110,3 +116,32 @@
 | Kimeta | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
 ║               |
+
+
+---
+
+# Archaeology Vacancies in Leipzig Region — 2026-12-30
+
+**Vacancies: 1**
+
+## Listings
+
+### 1. Archäologe/Archäologin (m/w/d) - mit Grabungserfahrung
+**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090420-S
+**Employer:** NET-TEC Ingenieurgesellschaft mbH
+**Location:** Berlin
+**Posted:** Vor 30 Tagen veröffentlicht
+**Work mode:** Hybrid
+**Category:** Excavation/Field
+**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
+**Reason:** Genuine archaeology field position with excavation experience at a German GmbH; Berlin is within 150km of Leipzig; hybrid work mode indicated by home-office possibility.
+
+---
+
+*Cycle: 2026-12-30_cycle-000009*
+*Search performed with 150km radius around Leipzig*
+*Terms: German + English archaeology academic positions*
+
+---
+*Generated: 2026-12-30 00:32:47 UTC*
+*Pipeline: Combined QA + Archaeology*
