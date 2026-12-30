@@ -1,12 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-29
+# QA Engineer Vacancies in Germany — 2026-12-30
 
-## Cycle: 2026-12-29_cycle-000009
-
----
-
-# QA Engineer Vacancies in Germany — 2026-12-29
-
-**Vacancies listed: 45**
+**Vacancies listed: 46**
 
 ## 1. Manual WEB QA Engineer (0)
 
@@ -19,8 +13,8 @@
 |---:|---|---|---|---|---|---|
 | 1 | [Test Manager / Test Coordinator (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004105813-S) | 50Hertz Transmission GmbH AD Berlin | Berlin | 2026-12-03 | Hybrid | Current |
 | 2 | [Softwareentwickler:in – Test Automation & Tooling (all genders) - 2 Jahre befristet](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004197485-S) | gematik GmbH | Berlin | 2026-12-22 | Hybrid | Current |
-| 3 | [Software Tester (all genders) (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-c75960fa_JB5329703-S) | ]init[ AG | Berlin, Berlin, DE | 2026-12-24 | Onsite | Current |
-| 4 | [Software Tester - Schwerpunkt Barrierefreiheit (all  (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-8db1c66d_JB5317598-S) | ]init[ AG | Berlin, Berlin, DE | 2026-12-08 | Onsite | Current |
+| 3 | [Software Tester (all genders) (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-c75960fa_JB5329703-S) | ]init[ AG | Berlin | 2026-12-24 | Unknown | Current |
+| 4 | [Software Tester - Schwerpunkt Barrierefreiheit (all  (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-8db1c66d_JB5317598-S) | ]init[ AG | Berlin | 2026-12-08 | Unknown | Current |
 | 5 | [Test Engineer (f/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/13644-316201-S) | think-cell | Berlin | 2026-12-17 | Unknown | Current |
 | 6 | [Senior Test Automation Engineer - BundesMessenger (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12336-a26f539j0455237-S) | BWI GmbH | Berlin | 2026-12-17 | Unknown | Current |
 | 7 | [QA Developer – Testautomatisierung & Agentic Testing (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19533-991567498-S) | Ströer SE & Co. KGaA | Berlin | 2026-12-22 | Hybrid | Current |
@@ -71,12 +65,13 @@
 | # | Position | Company | Location | Posted | Work mode | Verification |
 |---:|---|---|---|---|---|---|
 
-## Partially verified (2)
+## Partially verified (3)
 
 | # | Position | Company | Location | Posted | Work mode | Verification |
 |---:|---|---|---|---|---|---|
-| 1 | [Software Engineer Test Infrastructure (IaaS) - STACKIT (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-131339-STA-S) | Schwarz Digits | Berlin | 2026-11-03 | Unknown | Current / Partial |
-| 2 | [Software Tester (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100016133070-S) | Akhetonics GmbH | Berlin | 2026-11-12 | Unknown | Current / Partial |
+| 1 | [Software Engineer in Test (f/m/d)](https://www.arbeitnow.com/jobs/companies/thinkcellsoftware/software-engineer-in-test-191783) | thinkcell | Berlin | 2026-12-28 | Onsite | Current / Partial |
+| 2 | [Software Engineer Test Infrastructure (IaaS) - STACKIT (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/11858-SDE-131339-STA-S) | Schwarz Digits | Berlin | 2026-11-03 | Unknown | Current / Partial |
+| 3 | [Software Tester (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/19146-100016133070-S) | Akhetonics GmbH | Berlin | 2026-11-12 | Unknown | Current / Partial |
 
 ## Unclear (0)
 
@@ -91,56 +86,27 @@
 ## Sources
 | Source | Status | Last checked | Last successful use | Reason |
 |---|---|---|---|---|
-| Indeed Deutschland | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked) |
-| LinkedIn Jobs | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: Camofox preflight: no card carries vacancy body text (a title alone is not a posting) -- card-1: 'Sign in to see who you already know at CHECK24' (2012 chars); card-2: 'Sign in to see who you already know at Wilken Software Group' (2036 chars |
-| Arbeitsagentur Jobsuche | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| StepStone | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| XING Jobs | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: no card carries vacancy body text (a title alone is not a posting) -- 2 opened but all are indexes/teasers (card-1: '(Senior) SAP QM (PP oder MM) Consultant (m/w/d) - deutschlandweit' (5416 chars); card-2: 'Senior QA Engineer (m/f/ |
-| Hitmarker | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| Remotive | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| Arbeitnow Job Board API | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| GermanTechJobs | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| EuroTechJobs Test Analyst / Germany | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| Adzuna Deutschland | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| Glassdoor Deutschland | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked) |
-| Monster Deutschland | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked) |
-| Berlin Startup Jobs | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| Germany Startup Jobs | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
+| Indeed Deutschland | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked); Indeed preflight failed: Indeed blocked (captcha/blocked) |
+| LinkedIn Jobs | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: Camofox preflight: no card carries vacancy body text (a title alone is not a posting) -- card-1: 'Sign in to see who you already know at CHECK24' (2010 chars); card-2: 'Sign in to see who you already know at Wilken Software Group' (2101 chars |
+| Arbeitsagentur Jobsuche | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| StepStone | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| XING Jobs | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: no card carries vacancy body text (a title alone is not a posting) -- 2 opened but all are indexes/teasers (card-1: '(Senior) SAP QM (PP oder MM) Consultant (m/w/d) - deutschlandweit' (4831 chars); card-2: 'Senior QA Engineer (m/f/ |
+| Hitmarker | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| Remotive | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| Arbeitnow Job Board API | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| GermanTechJobs | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| EuroTechJobs Test Analyst / Germany | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| Adzuna Deutschland | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| Glassdoor Deutschland | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked); Glassdoor preflight failed: Glassdoor blocked (captcha/blocked) |
+| Monster Deutschland | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked); Monster preflight failed: Monster blocked (captcha/blocked) |
+| Berlin Startup Jobs | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| Germany Startup Jobs | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
 ║               |
-| JobNinja | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
+| JobNinja | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
 ║               |
-| Jobs.de | Used | 2026-12-29_cycle-1 | 2026-12-29_cycle-1 | cards collected |
-| Kimeta | Not used | 2026-12-29_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
+| Jobs.de | Used | 2026-12-30_cycle-1 | 2026-12-30_cycle-1 | cards collected |
+| Kimeta | Not used | 2026-12-30_cycle-1 | — | preflight blocked: all independent access methods failed: preflight: zero analyzable direct cards - listing may be blocked or changed; Crawl4AI failed after 2 attempts: rc=1                                               ║
 ║     playwright install                                     ║
 ║               |
-
-
----
-
-# Archaeology Vacancies in Leipzig Region — 2026-12-29
-
-**Vacancies: 1**
-
-## Listings
-
-### 1. Archäologe/Archäologin (m/w/d) - mit Grabungserfahrung
-**URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090420-S
-**Employer:** NET-TEC Ingenieurgesellschaft mbH
-**Location:** Berlin
-**Posted:** Vor 29 Tagen veröffentlicht
-**Work mode:** Hybrid
-**Category:** Excavation/Field
-**Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeologist position with excavation experience at NET-TEC GmbH in Berlin; Berlin is within the Leipzig radius and the listing is current.
-
----
-
-*Cycle: 2026-12-29_cycle-000009*
-*Search performed with 150km radius around Leipzig*
-*Terms: German + English archaeology academic positions*
-
----
-*Generated: 2026-12-29 00:59:42 UTC*
-*Pipeline: Combined QA + Archaeology*
