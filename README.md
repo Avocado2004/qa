@@ -1,6 +1,6 @@
-# QA & Archaeology Vacancies — 2026-12-30
+# QA & Archaeology Vacancies — 2026-12-31
 
-## Cycle: 2026-12-30_cycle-000009
+## Cycle: 2026-12-31_cycle-000009
 
 ---
 
@@ -120,7 +120,7 @@
 
 ---
 
-# Archaeology Vacancies in Leipzig Region — 2026-12-30
+# Archaeology Vacancies in Leipzig Region — 2026-12-31
 
 **Vacancies: 1**
 
@@ -130,18 +130,18 @@
 **URL:** https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004090420-S
 **Employer:** NET-TEC Ingenieurgesellschaft mbH
 **Location:** Berlin
-**Posted:** Vor 30 Tagen veröffentlicht
+**Posted:** Vor 30+ Tagen veröffentlicht
 **Work mode:** Hybrid
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeology field position with excavation experience at a German GmbH; Berlin is within 150km of Leipzig; hybrid work mode indicated by home-office possibility.
+**Reason:** Genuine archaeology excavation position with German employer in Berlin, which is within 150km of Leipzig.
 
 ---
 
-*Cycle: 2026-12-30_cycle-000009*
+*Cycle: 2026-12-31_cycle-000009*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-30 00:32:47 UTC*
+*Generated: 2026-12-31 00:34:35 UTC*
 *Pipeline: Combined QA + Archaeology*
