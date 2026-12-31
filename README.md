@@ -1,6 +1,6 @@
 # QA & Archaeology Vacancies — 2026-12-31
 
-## Cycle: 2026-12-31_cycle-000009
+## Cycle: 2026-12-31_cycle-122617
 
 ---
 
@@ -134,14 +134,14 @@
 **Work mode:** Hybrid
 **Category:** Excavation/Field
 **Geo (≤150km):** ✅  **Role match:** ✅  **German entity:** ✅
-**Reason:** Genuine archaeology excavation position with German employer in Berlin, which is within 150km of Leipzig.
+**Reason:** Genuine field archaeology position with excavation experience, employer is German GmbH, location Berlin within 150km of Leipzig.
 
 ---
 
-*Cycle: 2026-12-31_cycle-000009*
+*Cycle: 2026-12-31_cycle-122617*
 *Search performed with 150km radius around Leipzig*
 *Terms: German + English archaeology academic positions*
 
 ---
-*Generated: 2026-12-31 00:34:35 UTC*
+*Generated: 2026-12-31 12:55:12 UTC*
 *Pipeline: Combined QA + Archaeology*
